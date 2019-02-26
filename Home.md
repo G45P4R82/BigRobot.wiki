@@ -1,1 +1,1 @@
-Welcome to the BigRobot wiki!
+Bem vindo a Wiki da Comunidade BigRobots
